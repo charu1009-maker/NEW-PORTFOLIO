@@ -1,0 +1,81 @@
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  max-width: 760px;
+}
+
+.exp-card {
+  padding: 30px;
+}
+
+.exp-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.exp-card__head h2 {
+  font-size: 20px;
+}
+
+.exp-card__company {
+  margin-top: 6px;
+  color: var(--saffron);
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.exp-card__meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.exp-card__list {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.exp-card__list li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--ink-dim);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.exp-card__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.exp-card__tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 18px;
+}
+
+.exp-card__cert {
+  margin-top: 20px;
+  padding: 9px 18px;
+  font-size: 13px;
+}
+
+.exp-card__cert-note {
+  margin-top: 18px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-faint);
+}

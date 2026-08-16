@@ -1,0 +1,25 @@
+.resume-frame {
+  padding: 12px;
+  overflow: hidden;
+}
+
+.resume-frame__iframe {
+  width: 100%;
+  height: 80vh;
+  min-height: 480px;
+  border: none;
+  border-radius: 12px;
+  background: var(--ivory);
+}
+
+.resume-fallback {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--ink-faint);
+  font-size: 13.5px;
+}
+
+.resume-fallback a {
+  color: var(--saffron);
+  font-weight: 600;
+}

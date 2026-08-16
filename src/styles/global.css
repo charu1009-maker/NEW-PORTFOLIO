@@ -1,0 +1,59 @@
+/* Subtle circuit-dot texture used behind hero/dark sections. Applied via
+   the .texture class so it stays a deliberate, reused signature rather
+   than scattered decoration. */
+.texture {
+  position: relative;
+  isolation: isolate;
+}
+
+.texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(var(--line-solid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 85%);
+  opacity: 0.5;
+}
+
+.focus-card {
+  padding: 26px;
+}
+
+.focus-card h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.focus-card p {
+  margin-top: 10px;
+  color: var(--ink-dim);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.three-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .three-col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .two-col,
+  .three-col {
+    grid-template-columns: 1fr;
+  }
+}
